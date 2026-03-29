@@ -1,0 +1,21 @@
+{
+  "query": "temperatures",
+  "total_documents": 35,
+  "results": [
+    {
+      "document": "doc_03_climate_change.txt",
+      "score": 0.069,
+      "snippet": "The Science of Global Warming ============================="
+    },
+    {
+      "document": "doc_006_climate_change_1.txt",
+      "score": 0.0591,
+      "snippet": "Global temperatures have risen by approximately 1.1 degrees Celsius since the pre-industrial era. This warming trend is driven by greenhouse gas emissions from human activities like burning fossil fue..."
+    },
+    {
+      "document": "doc_04_climate_change.txt",
+      "score": 0.0351,
+      "snippet": "Sustainable Agriculture and Food Systems ========================================"
+    }
+  ]
+}

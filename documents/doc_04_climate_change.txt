@@ -1,0 +1,18 @@
+Sustainable Agriculture and Food Systems
+========================================
+
+Agriculture is both a significant contributor to climate change and one of the sectors most vulnerable to its impacts. The global food system accounts for approximately one-third of all greenhouse gas emissions when land use change, farming, food processing, packaging, and transportation are all taken into account.
+
+Livestock production is the largest single source of agricultural greenhouse gas emissions. Cattle and other ruminants produce methane during digestion, a potent greenhouse gas with approximately 80 times the warming potential of carbon dioxide over a 20-year period. The land required for grazing and feed crop production also contributes to deforestation, particularly in tropical regions.
+
+Rice cultivation is another significant source of methane emissions. Flooded rice paddies create anaerobic conditions in which methane-producing microorganisms thrive. As global demand for rice continues to grow with population increase, finding ways to reduce emissions from rice farming without compromising yields is a major research priority.
+
+Synthetic fertilizers, while essential for modern agricultural productivity, contribute to greenhouse gas emissions through the release of nitrous oxide, a potent long-lived greenhouse gas. Improving fertilizer efficiency through precision agriculture technologies can reduce emissions while also lowering input costs for farmers.
+
+Food waste is a massive and often overlooked contributor to climate change. Approximately one-third of all food produced globally is lost or wasted at various points along the supply chain. When food decomposes in landfills, it generates methane. Reducing food waste through better supply chain management, consumer education, and policy measures could make a significant contribution to climate goals.
+
+Alternative protein sources are gaining traction as more sustainable substitutes for conventional meat. Plant-based meat alternatives have improved dramatically in taste and texture, while cultured meat grown from animal cells in bioreactors is approaching commercial viability. Insect protein, long consumed in many parts of the world, is also attracting growing investment as an efficient and low-emission protein source.
+
+Regenerative agriculture practices aim to restore soil health while sequestering carbon from the atmosphere. Techniques including cover cropping, reduced tillage, rotational grazing, and composting can build soil organic matter over time, turning agricultural land from a carbon source into a carbon sink. Some researchers believe that widespread adoption of regenerative practices could sequester billions of tons of carbon dioxide annually.
+
+The impacts of climate change on agriculture are already being felt across the globe. Changing rainfall patterns, more frequent extreme weather events, rising temperatures, and shifting pest and disease distributions are all affecting crop yields and food security. Farmers in developing countries, who often lack the resources to adapt, are among the most vulnerable to these changes.

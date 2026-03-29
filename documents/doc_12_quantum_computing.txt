@@ -1,0 +1,18 @@
+Quantum Computing Fundamentals
+==============================
+
+Quantum computing harnesses the principles of quantum mechanics to perform calculations in ways that are fundamentally impossible for classical computers. While a classical computer stores and processes information in bits that are always either 0 or 1, a quantum computer uses quantum bits, or qubits, that can exist in a superposition of 0 and 1 simultaneously. This property, along with quantum entanglement and interference, gives quantum computers their extraordinary potential.
+
+Superposition allows a qubit to represent both 0 and 1 at the same time. A system of n qubits can represent 2^n states simultaneously, allowing a quantum computer to explore an exponentially large solution space in parallel. This parallelism is not magic — extracting the answer still requires careful algorithm design — but it enables certain types of problems to be solved dramatically faster than with classical approaches.
+
+Quantum entanglement is a phenomenon in which pairs or groups of qubits become correlated in such a way that the quantum state of each qubit cannot be described independently of the others. Entangled qubits can be used to perform coordinated operations and transfer information in ways that have no classical analog. Entanglement is a critical resource for many quantum algorithms and quantum communication protocols.
+
+Quantum interference is used in quantum algorithms to amplify the probability of finding correct answers while suppressing the probability of incorrect ones. Algorithm designers must carefully choreograph the evolution of a quantum state so that computational paths leading to wrong answers interfere destructively, while paths leading to the right answer interfere constructively.
+
+Quantum error correction is one of the most significant technical challenges in building practical quantum computers. Qubits are extremely fragile and susceptible to errors caused by interaction with their environment, a phenomenon called decoherence. Running a useful quantum algorithm requires maintaining qubit coherence for long enough to complete the computation. Quantum error correction codes protect logical qubits by encoding them across many physical qubits, but this significantly increases the hardware requirements.
+
+Superconducting circuits are the leading hardware platform for quantum computing, used by several of the largest technology companies and government research programs. Superconducting qubits operate at temperatures near absolute zero, far colder than outer space, requiring sophisticated cryogenic infrastructure. Despite these engineering challenges, superconducting processors have demonstrated the fastest progress in increasing qubit counts and reducing error rates.
+
+Trapped ion quantum computers use individual charged atoms confined by electromagnetic fields as qubits. Ion qubits have excellent coherence properties and can be entangled with very high fidelity, but the systems are more difficult to scale to large numbers of qubits compared to superconducting circuits. Several companies are pursuing trapped ion architectures as a path to high-quality, if modestly sized, quantum processors.
+
+The quantum computing landscape also includes photonic, topological, and neutral atom platforms, each with distinct technical tradeoffs. The diversity of approaches reflects the fact that no single hardware platform has yet demonstrated clear superiority, and the field is still determining which technology will ultimately deliver the most powerful and practical quantum computers. Significant investment from governments and corporations worldwide is accelerating progress across all fronts.

@@ -1,0 +1,18 @@
+The Global Energy Transition
+============================
+
+The global energy transition represents one of the most significant industrial transformations in human history — a shift from an energy system built on fossil fuels accumulated over millions of years to one powered by renewable flows of sunlight and wind. This transition is being driven by the urgent need to reduce greenhouse gas emissions, the falling costs of clean energy technologies, and the growing political and social momentum behind climate action.
+
+Solar photovoltaic technology has experienced the most dramatic cost reduction of any energy technology in history. The cost of solar panels has fallen by more than 90 percent over the past decade, driven by manufacturing scale, technological improvements, and competition among producers. Solar is now the cheapest source of new electricity generation in most of the world, a fact that would have seemed impossible to most energy analysts just fifteen years ago.
+
+Wind energy has experienced similarly dramatic cost reductions, particularly for offshore installations. Modern offshore wind turbines are engineering marvels, with rotor diameters exceeding 200 meters and power outputs of 15 megawatts or more per turbine. Offshore wind resources are typically stronger and more consistent than onshore resources, and the ocean provides access to areas where land constraints prevent wind development.
+
+Battery energy storage is the critical enabler for integrating large shares of variable renewable energy into electricity grids. Lithium-ion battery costs have fallen by more than 90 percent over the past decade, following a similar trajectory to solar panels. Grid-scale battery installations are now being deployed at gigawatt-hour scale, capable of storing enough energy to power millions of homes for several hours.
+
+Green hydrogen is emerging as a potential solution for decarbonizing sectors where direct electrification is difficult. Produced by using renewable electricity to split water molecules through electrolysis, green hydrogen can serve as a clean fuel or feedstock for industrial processes including steel production, chemical manufacturing, and long-distance shipping. Electrolyzer costs are falling rapidly, and many countries are investing heavily in green hydrogen infrastructure.
+
+The electricity grid must be fundamentally transformed to accommodate the transition to renewable energy. Traditional power grids were designed to distribute electricity from a small number of large centralized generators to passive consumers. The renewable energy future requires a grid that can handle power flowing from millions of distributed solar panels and wind farms in multiple directions, while maintaining reliable supply and frequency.
+
+Energy efficiency improvements play an equally important role in the energy transition alongside renewable energy deployment. Buildings account for approximately 40 percent of global energy consumption, much of which can be reduced through better insulation, more efficient heating and cooling systems, LED lighting, and smart building management. Electrifying heating with heat pumps, which are two to four times more efficient than combustion heating, is a particularly impactful opportunity.
+
+The geopolitical implications of the energy transition are profound. Countries that are heavily dependent on fossil fuel exports face serious economic disruption as global demand for oil and gas eventually peaks and declines. Meanwhile, countries with abundant renewable energy resources and the manufacturing capabilities to produce solar panels, wind turbines, and batteries are positioned to gain strategic advantages in the new energy economy.

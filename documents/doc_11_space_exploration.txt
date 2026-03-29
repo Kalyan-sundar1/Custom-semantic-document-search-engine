@@ -1,0 +1,18 @@
+The New Space Economy
+=====================
+
+The commercial space industry has undergone a profound transformation over the past two decades, shifting from an activity almost exclusively conducted by government agencies to a dynamic sector driven by private enterprise and entrepreneurship. This new space economy encompasses satellite communications, Earth observation, launch services, space tourism, and the emerging frontier of in-space manufacturing.
+
+The dramatic reduction in launch costs has been the single most important enabler of the commercial space revolution. Reusable rocket technology, pioneered by private launch providers, has reduced the cost of reaching orbit by a factor of ten or more compared to expendable vehicles of the previous generation. This cost reduction has unlocked demand for space services that was previously economically unviable.
+
+The small satellite revolution has been enabled by miniaturization of electronics and the dramatic cost reduction in launch services. CubeSats and other small satellites can be manufactured for a fraction of the cost of traditional large satellites, enabling startups, universities, and government agencies with limited budgets to access space. Constellations of hundreds or thousands of small satellites are providing Earth observation and communications services with unprecedented coverage and revisit rates.
+
+Earth observation services from space are generating enormous economic value across multiple industries. Agricultural companies use satellite imagery to monitor crop health and optimize irrigation. Insurance companies assess property damage from natural disasters. Financial analysts monitor shipping traffic, construction activity, and retail parking lots to gain investment insights. Environmental agencies track deforestation, ocean temperatures, and air quality with global coverage.
+
+Satellite internet constellations are the most ambitious commercial space ventures currently underway. Networks of thousands of satellites in low Earth orbit aim to provide high-speed broadband coverage to every point on the planet, including remote rural areas and the open ocean that lack terrestrial broadband infrastructure. The potential market for connecting the billions of people still without reliable internet access is enormous.
+
+Space tourism is transitioning from a concept to a nascent industry. Several companies are offering suborbital experiences providing a few minutes of weightlessness and views of Earth from space. Orbital tourism remains extraordinarily expensive, limited to a tiny number of wealthy individuals who can afford tickets on commercial crew vehicles. However, as launch costs continue to decline, the addressable market for orbital tourism should expand.
+
+In-space manufacturing represents a longer-term but potentially transformative commercial opportunity. The unique environment of orbit — including microgravity, vacuum, and abundant solar energy — enables the production of materials and products that are difficult or impossible to manufacture on Earth. Research aboard the International Space Station has demonstrated the potential for manufacturing superior fiber optic cables, pharmaceuticals, and metal alloys in orbit.
+
+Lunar resources are attracting growing commercial interest alongside the renewed government focus on returning humans to the Moon. Water ice at the lunar poles could be processed into rocket propellant, potentially making the Moon a refueling station for missions deeper into the solar system. Helium-3, rare on Earth but present in the lunar regolith, is theoretically useful as fuel for nuclear fusion reactors.

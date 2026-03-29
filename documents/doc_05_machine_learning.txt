@@ -1,0 +1,18 @@
+Supervised Learning Fundamentals
+================================
+
+Supervised learning is the most widely used paradigm in machine learning, forming the foundation of countless real-world applications from email spam filters to medical diagnosis systems. The core idea is elegantly simple: given a set of input-output pairs, train a model to learn the mapping function that can predict outputs for new, unseen inputs.
+
+The training process begins with a labeled dataset — a collection of examples where both the input features and the correct output are known. For instance, a dataset of house prices might contain features such as square footage, number of bedrooms, location, and age, along with the sale price of each house. The learning algorithm adjusts the model parameters to minimize the difference between predicted and actual outputs across all training examples.
+
+Classification and regression are the two primary types of supervised learning tasks. In classification, the model predicts which category an input belongs to — for example, whether an email is spam or not spam, or which digit a handwritten image represents. In regression, the model predicts a continuous numerical value, such as a house price or tomorrow's temperature.
+
+Linear regression is one of the simplest and most interpretable supervised learning algorithms. It models the relationship between input features and a continuous output as a linear function. Despite its simplicity, linear regression remains useful in many practical applications and serves as an important baseline against which more complex models are compared.
+
+Decision trees learn to make predictions by recursively splitting the data based on feature values, creating a tree-like structure of decision rules. They are highly interpretable — it is easy to visualize and explain how a decision tree arrives at a prediction. However, individual decision trees tend to overfit the training data, performing well on training examples but poorly on new data.
+
+Random forests address the overfitting problem of individual decision trees by training an ensemble of trees on random subsets of the training data and features. The predictions of all trees are averaged to produce the final output. This averaging process reduces variance and typically produces much more accurate and robust predictions than a single tree.
+
+Support vector machines find the optimal boundary — called a hyperplane — that separates data points belonging to different classes with the maximum possible margin. They are particularly effective in high-dimensional spaces and remain popular for text classification, image recognition, and bioinformatics applications despite being somewhat overshadowed by deep learning in recent years.
+
+Neural networks are inspired by the structure of the biological brain, consisting of layers of interconnected nodes that transform input features through a series of nonlinear operations. Deep neural networks with many layers have proven extraordinarily capable at learning complex patterns from large amounts of data, achieving human-level or superhuman performance on tasks including image recognition, speech recognition, and natural language understanding.

@@ -1,0 +1,18 @@
+Decentralized Finance Explained
+===============================
+
+Decentralized finance, widely known as DeFi, represents an attempt to recreate traditional financial services including lending, borrowing, trading, and insurance using blockchain technology and smart contracts, without relying on banks, brokerages, or other financial intermediaries. Built primarily on the Ethereum blockchain, DeFi has grown from a niche experiment to a global ecosystem with tens of billions of dollars in assets under management.
+
+Smart contracts are the foundational building block of DeFi. These self-executing programs running on a blockchain automatically enforce the terms of agreements when predefined conditions are met, without requiring trust in any counterparty or intermediary. Once deployed, smart contracts execute exactly as programmed and cannot be modified, making them transparent and predictable but also inflexible.
+
+Decentralized exchanges allow users to trade cryptocurrencies directly with each other without depositing funds with a centralized platform. Instead of traditional order books, most decentralized exchanges use automated market makers — algorithms that set prices based on the ratio of two assets in a liquidity pool. Liquidity providers deposit pairs of assets into these pools and earn fees from trades in proportion to their share of the pool.
+
+Decentralized lending protocols allow users to borrow and lend cryptocurrency assets without credit checks or traditional underwriting. Borrowers must post collateral worth more than the amount they borrow, protecting lenders against default. Interest rates are set algorithmically based on supply and demand for each asset. These protocols operate continuously without business hours and are accessible to anyone with an internet connection and a cryptocurrency wallet.
+
+Yield farming emerged as a way for DeFi protocols to attract liquidity by offering token rewards to users who deposit assets. By moving assets between protocols to maximize rewards, yield farmers can earn returns far higher than traditional savings accounts, although these returns come with significant risks including smart contract exploits and token price volatility.
+
+The DeFi ecosystem has experienced significant growing pains including numerous high-profile hacks and exploits. Flaws in smart contract code have allowed attackers to drain hundreds of millions of dollars from protocols. Unlike traditional finance where fraud or theft can sometimes be reversed, transactions on public blockchains are generally irreversible, meaning stolen funds are usually permanently lost.
+
+Stablecoins play a crucial role in DeFi by providing assets whose value is pegged to a stable reference like the US dollar. Fiat-backed stablecoins hold equivalent reserves of dollars in bank accounts, while algorithmic stablecoins attempt to maintain their peg through monetary policy implemented in smart contracts. The collapse of the TerraUSD algorithmic stablecoin in 2022 wiped out billions of dollars in value and highlighted the fragility of algorithmic stability mechanisms.
+
+Regulatory scrutiny of DeFi is intensifying as governments seek to apply financial regulations to decentralized protocols. Key questions include how to apply anti-money laundering requirements to protocols that are designed to be anonymous, who bears regulatory responsibility for protocols governed by decentralized autonomous organizations, and how securities laws apply to DeFi tokens and governance mechanisms.

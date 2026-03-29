@@ -1,0 +1,18 @@
+Zero Trust Security Architecture
+================================
+
+The traditional approach to network security was built around the concept of a defensible perimeter. Organizations invested heavily in firewalls and other controls to keep attackers outside the network, while trusting everything inside. This castle-and-moat model has proven fundamentally inadequate in the modern environment of cloud computing, remote work, and sophisticated adversaries.
+
+Zero trust is a security philosophy built on the principle of never trust, always verify. In a zero trust architecture, no user, device, or network connection is implicitly trusted, regardless of whether it is inside or outside the traditional network perimeter. Every access request must be authenticated, authorized, and continuously validated based on multiple factors including identity, device health, location, and behavior.
+
+Identity and access management is the cornerstone of zero trust implementation. Strong authentication mechanisms including multi-factor authentication are applied to all users and services. Identity providers issue short-lived credentials that must be regularly renewed, reducing the value of compromised credentials. Privileged access management ensures that high-risk administrative accounts are subject to the strictest controls.
+
+Micro-segmentation divides the network into small zones with strict access controls between them. Unlike traditional network segmentation that creates a few large segments, micro-segmentation can isolate individual applications or workloads from each other. This dramatically limits the ability of an attacker who has gained access to one part of the network to move laterally to other systems.
+
+Endpoint security plays a critical role in zero trust because access decisions must take into account the security posture of the device making the request. Endpoint detection and response tools continuously monitor devices for signs of compromise, while mobile device management systems enforce security policies and can remotely wipe lost or stolen devices.
+
+Data-centric security focuses protection directly on sensitive data rather than the infrastructure around it. Data loss prevention tools monitor data flows and enforce policies that prevent sensitive information from being exfiltrated through email, cloud storage, or other channels. Data classification systems identify and label sensitive data so that appropriate controls can be applied automatically.
+
+Cloud computing has both created the need for zero trust and provided many of the tools needed to implement it. Cloud identity providers, software-defined networking, and cloud-native security services make it possible to implement zero trust principles at scale without the capital investment required for traditional hardware-based security controls.
+
+Government agencies and regulated industries are increasingly adopting zero trust as a mandatory security framework. The United States federal government issued an executive order mandating zero trust adoption across federal agencies, with specific milestones and maturity targets. Regulated industries including financial services and healthcare are incorporating zero trust requirements into compliance frameworks.
